@@ -1,0 +1,59 @@
+{
+  "name": "java-rest-assured",
+  "frameworks": [
+    "Unknown"
+  ],
+  "testFiles": [
+    "target/surefire-reports/testng-reports.js",
+    "target/surefire-reports/testng-reports2.js"
+  ],
+  "sourceFiles": [
+    "src/test/java/com/veriqa/tests/HTTPBinAPITests.java",
+    "src/test/java/com/veriqa/tests/JSONPlaceholderAPITests.java",
+    "src/test/java/com/veriqa/tests/ReqResAPITests.java",
+    "target/surefire-reports/Surefire suite/Surefire test.html",
+    "target/surefire-reports/VeriQA API Testing Suite/HTTPBin API Tests.html",
+    "target/surefire-reports/VeriQA API Testing Suite/JSONPlaceholder API Tests.html",
+    "target/surefire-reports/emailable-report.html",
+    "target/surefire-reports/index.html",
+    "target/surefire-reports/jquery-3.6.0.min.js",
+    "target/surefire-reports/old/Surefire suite/classes.html",
+    "target/surefire-reports/old/Surefire suite/groups.html",
+    "target/surefire-reports/old/Surefire suite/index.html",
+    "target/surefire-reports/old/Surefire suite/main.html",
+    "target/surefire-reports/old/Surefire suite/methods-alphabetical.html",
+    "target/surefire-reports/old/Surefire suite/methods-not-run.html",
+    "target/surefire-reports/old/Surefire suite/methods.html",
+    "target/surefire-reports/old/Surefire suite/reporter-output.html",
+    "target/surefire-reports/old/Surefire suite/testng.xml.html",
+    "target/surefire-reports/old/Surefire suite/toc.html",
+    "target/surefire-reports/old/VeriQA API Testing Suite/classes.html",
+    "target/surefire-reports/old/VeriQA API Testing Suite/groups.html",
+    "target/surefire-reports/old/VeriQA API Testing Suite/index.html",
+    "target/surefire-reports/old/VeriQA API Testing Suite/main.html",
+    "target/surefire-reports/old/VeriQA API Testing Suite/methods-alphabetical.html",
+    "target/surefire-reports/old/VeriQA API Testing Suite/methods-not-run.html",
+    "target/surefire-reports/old/VeriQA API Testing Suite/methods.html",
+    "target/surefire-reports/old/VeriQA API Testing Suite/reporter-output.html",
+    "target/surefire-reports/old/VeriQA API Testing Suite/testng.xml.html",
+    "target/surefire-reports/old/VeriQA API Testing Suite/toc.html",
+    "target/surefire-reports/old/index.html",
+    "target/surefire-reports/testng-reports.css",
+    "target/surefire-reports/testng-reports.js",
+    "target/surefire-reports/testng-reports1.css",
+    "target/surefire-reports/testng-reports2.js",
+    "target/surefire-reports/testng.css"
+  ],
+  "structure": {
+    ".github": "directory",
+    "src": "directory",
+    "target": "directory"
+  },
+  "dependencies": {
+    "dependencies": {},
+    "devDependencies": {}
+  },
+  "setupDate": "2025-11-16T17:04:16.250Z",
+  "version": "3.0.0",
+  "lastUpdated": "2025-11-16T17:04:16.250Z"
+}

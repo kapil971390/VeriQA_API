@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="VeriQA API Testing Suite" verbose="1">
+    
+    <parameter name="baseURI" value="https://jsonplaceholder.typicode.com"/>
+    
+    <test name="JSONPlaceholder API Tests" preserve-order="true">
+        <classes>
+            <class name="com.veriqa.tests.JSONPlaceholderAPITests"/>
+        </classes>
+    </test>
+    
+    <test name="HTTPBin API Tests" preserve-order="true">
+        <classes>
+            <class name="com.veriqa.tests.HTTPBinAPITests"/>
+        </classes>
+    </test>
+    
+    <!-- ReqRes tests disabled due to API authentication requirements -->
+    <!-- 
+    <test name="ReqRes API Tests" preserve-order="true">
+        <classes>
+            <class name="com.veriqa.tests.ReqResAPITests"/>
+        </classes>
+    </test>
+    -->
+    
+</suite>
