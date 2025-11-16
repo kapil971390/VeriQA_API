@@ -138,5 +138,4 @@ mvn test
 **Status**: ✅ **UPGRADE COMPLETED SUCCESSFULLY**
 
 **Date**: November 16, 2025  
-**Upgraded by**: GitHub Copilot Assistant  
-**Duration**: ~10 minutes
+**Upgraded by**: Kapil Rathore

@@ -1,12 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
-<suite name="VeriQA API Testing Suite" verbose="1">
+<suite name="VeriQA Enhanced API Testing Suite" verbose="1" parallel="tests" thread-count="3">
     
     <parameter name="baseURI" value="https://jsonplaceholder.typicode.com"/>
     
-    <test name="JSONPlaceholder API Tests" preserve-order="true">
+    <test name="Core JSONPlaceholder API Tests" preserve-order="true">
         <classes>
             <class name="com.veriqa.tests.JSONPlaceholderAPITests"/>
+        </classes>
+    </test>
+    
+    <test name="Advanced API Testing Scenarios" preserve-order="true">
+        <classes>
+            <class name="com.veriqa.tests.AdvancedAPITests"/>
         </classes>
     </test>
     

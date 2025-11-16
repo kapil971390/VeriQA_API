@@ -1,5 +1,7 @@
 package com.veriqa.tests;
 
+import com.veriqa.utils.ResponseValidator;
+import com.veriqa.utils.TestDataManager;
 import io.restassured.RestAssured;
 import io.restassured.http.ContentType;
 import io.restassured.response.Response;
@@ -45,7 +47,7 @@ public class JSONPlaceholderAPITests {
 
     @Test(priority = 2)
     @Story("User Management API")
-    @Description("Verify GET /users/{id} returns specific user details")
+    @Description("Verify GET /users/{id} returns specific user details with enhanced validation")
     @Severity(SeverityLevel.CRITICAL)
     public void testGetUserById() {
         int userId = 1;
@@ -67,9 +69,16 @@ public class JSONPlaceholderAPITests {
             .body("company", notNullValue())
             .extract().response();
 
+        // Enhanced validation using utility classes
+        ResponseValidator.validateResponseTime(response, 3000);
+        ResponseValidator.validateRequiredFields(response, "id", "name", "email", "username");
+        ResponseValidator.validateEmailFormat(response, "email");
+        ResponseValidator.validateIdField(response, "id");
+
         // Additional validation
         String userName = response.jsonPath().getString("name");
         Assert.assertNotNull(userName, "User name should not be null");
+        Assert.assertTrue(userName.length() > 0, "User name should not be empty");
     }
 
     @Test(priority = 3)

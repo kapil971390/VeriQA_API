@@ -1,0 +1,48 @@
+{
+  "validUser": {
+    "name": "VeriQA Test User",
+    "email": "testuser@veriqa.com",
+    "username": "veriqa_tester",
+    "phone": "+91-9876543210",
+    "website": "www.veriqa.com",
+    "company": {
+      "name": "VeriQA Solutions",
+      "catchPhrase": "Quality Assurance Excellence",
+      "bs": "innovative testing solutions"
+    },
+    "address": {
+      "street": "Test Street",
+      "suite": "Suite 123",
+      "city": "Test City",
+      "zipcode": "12345",
+      "geo": {
+        "lat": "28.6139",
+        "lng": "77.2090"
+      }
+    }
+  },
+  "invalidUser": {
+    "name": "",
+    "email": "invalid-email",
+    "username": "test@user",
+    "phone": "invalid-phone"
+  },
+  "updateUser": {
+    "name": "Updated VeriQA User",
+    "job": "Senior QA Engineer",
+    "company": "VeriQA Testing Labs"
+  },
+  "testCredentials": {
+    "valid": {
+      "email": "eve.holt@reqres.in",
+      "password": "cityslicka"
+    },
+    "invalid": {
+      "email": "invalid@email.com",
+      "password": "wrongpassword"
+    },
+    "missing": {
+      "email": "test@example.com"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "jsonplaceholder": {
+    "base_uri": "https://jsonplaceholder.typicode.com",
+    "endpoints": {
+      "users": "/users",
+      "posts": "/posts",
+      "comments": "/comments",
+      "albums": "/albums",
+      "photos": "/photos",
+      "todos": "/todos"
+    }
+  },
+  "httpbin": {
+    "base_uri": "https://httpbin.org",
+    "endpoints": {
+      "get": "/get",
+      "post": "/post",
+      "put": "/put",
+      "delete": "/delete",
+      "headers": "/headers",
+      "status": "/status/{code}",
+      "delay": "/delay/{seconds}",
+      "basic_auth": "/basic-auth/{username}/{password}",
+      "json": "/json",
+      "xml": "/xml"
+    }
+  },
+  "reqres": {
+    "base_uri": "https://reqres.in",
+    "endpoints": {
+      "users": "/api/users",
+      "register": "/api/register",
+      "login": "/api/login",
+      "user": "/api/users/{id}"
+    }
+  }
+}
