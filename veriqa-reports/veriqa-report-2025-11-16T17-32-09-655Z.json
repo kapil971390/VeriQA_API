@@ -1,0 +1,369 @@
+{
+  "oldCommit": "ad2d31c",
+  "newCommit": "70da0b2",
+  "changes": {
+    "oldCommit": {
+      "hash": "ad2d31c",
+      "message": "Initial commit: VeriQA API Testing Framework with Java 21 LTS",
+      "author": "Kapil",
+      "email": "kapil9713@gmail.com",
+      "date": "2025-11-16T22:39:55+05:30"
+    },
+    "newCommit": {
+      "hash": "70da0b2",
+      "message": "🚀 Enhanced API Testing Framework with Advanced Features",
+      "author": "Kapil",
+      "email": "kapil9713@gmail.com",
+      "date": "2025-11-16T22:57:07+05:30"
+    },
+    "summary": {
+      "filesChanged": 10,
+      "insertions": 551,
+      "deletions": 5
+    },
+    "files": [
+      {
+        "path": ".veriqa.json",
+        "type": "config",
+        "changes": 63,
+        "insertions": 63,
+        "deletions": 0,
+        "content": {
+          "additions": [
+            "++ b/.veriqa.json",
+            "{",
+            "\"name\": \"VeriQA_API\",",
+            "\"frameworks\": [",
+            "\"Unknown\"",
+            "],",
+            "\"testFiles\": [",
+            "\"java-rest-assured/target/surefire-reports/testng-reports.js\",",
+            "\"java-rest-assured/target/surefire-reports/testng-reports2.js\"",
+            "],"
+          ],
+          "deletions": [
+            "-- /dev/null"
+          ],
+          "hasBinaryChanges": false,
+          "diffSize": 3775
+        }
+      },
+      {
+        "path": "JAVA_UPGRADE_SUMMARY.md",
+        "type": "source",
+        "changes": 3,
+        "insertions": 1,
+        "deletions": 2,
+        "content": {
+          "additions": [
+            "++ b/JAVA_UPGRADE_SUMMARY.md",
+            "**Upgraded by**: Kapil Rathore"
+          ],
+          "deletions": [
+            "-- a/JAVA_UPGRADE_SUMMARY.md",
+            "**Upgraded by**: GitHub Copilot Assistant",
+            "**Duration**: ~10 minutes"
+          ],
+          "hasBinaryChanges": false,
+          "diffSize": 369
+        }
+      },
+      {
+        "path": "java-rest-assured/src/test/java/com/veriqa/tests/AdvancedAPITests.java",
+        "type": "source",
+        "changes": 216,
+        "insertions": 216,
+        "deletions": 0,
+        "content": {
+          "additions": [
+            "++ b/java-rest-assured/src/test/java/com/veriqa/tests/AdvancedAPITests.java",
+            "package com.veriqa.tests;",
+            "",
+            "import com.veriqa.utils.ResponseValidator;",
+            "import com.veriqa.utils.TestDataManager;",
+            "import io.restassured.RestAssured;",
+            "import io.restassured.http.ContentType;",
+            "import io.restassured.response.Response;",
+            "import io.qameta.allure.*;",
+            "import org.testng.Assert;"
+          ],
+          "deletions": [
+            "-- /dev/null"
+          ],
+          "hasBinaryChanges": false,
+          "diffSize": 7583
+        }
+      },
+      {
+        "path": "java-rest-assured/src/test/java/com/veriqa/tests/JSONPlaceholderAPITests.java",
+        "type": "source",
+        "changes": 11,
+        "insertions": 10,
+        "deletions": 1,
+        "content": {
+          "additions": [
+            "++ b/java-rest-assured/src/test/java/com/veriqa/tests/JSONPlaceholderAPITests.java",
+            "import com.veriqa.utils.ResponseValidator;",
+            "import com.veriqa.utils.TestDataManager;",
+            "@Description(\"Verify GET /users/{id} returns specific user details with enhanced validation\")",
+            "// Enhanced validation using utility classes",
+            "ResponseValidator.validateResponseTime(response, 3000);",
+            "ResponseValidator.validateRequiredFields(response, \"id\", \"name\", \"email\", \"username\");",
+            "ResponseValidator.validateEmailFormat(response, \"email\");",
+            "ResponseValidator.validateIdField(response, \"id\");",
+            ""
+          ],
+          "deletions": [
+            "-- a/java-rest-assured/src/test/java/com/veriqa/tests/JSONPlaceholderAPITests.java",
+            "@Description(\"Verify GET /users/{id} returns specific user details\")"
+          ],
+          "hasBinaryChanges": false,
+          "diffSize": 1789
+        }
+      },
+      {
+        "path": "java-rest-assured/src/test/java/com/veriqa/utils/ResponseValidator.java",
+        "type": "source",
+        "changes": 101,
+        "insertions": 101,
+        "deletions": 0,
+        "content": {
+          "additions": [
+            "++ b/java-rest-assured/src/test/java/com/veriqa/utils/ResponseValidator.java",
+            "package com.veriqa.utils;",
+            "",
+            "import io.restassured.response.Response;",
+            "import org.testng.Assert;",
+            "",
+            "import java.time.LocalDateTime;",
+            "import java.time.format.DateTimeFormatter;",
+            "import java.util.List;",
+            ""
+          ],
+          "deletions": [
+            "-- /dev/null"
+          ],
+          "hasBinaryChanges": false,
+          "diffSize": 4356
+        }
+      },
+      {
+        "path": "java-rest-assured/src/test/java/com/veriqa/utils/TestDataManager.java",
+        "type": "source",
+        "changes": 63,
+        "insertions": 63,
+        "deletions": 0,
+        "content": {
+          "additions": [
+            "++ b/java-rest-assured/src/test/java/com/veriqa/utils/TestDataManager.java",
+            "package com.veriqa.utils;",
+            "",
+            "import com.fasterxml.jackson.databind.JsonNode;",
+            "import com.fasterxml.jackson.databind.ObjectMapper;",
+            "import java.io.IOException;",
+            "import java.io.InputStream;",
+            "import java.util.HashMap;",
+            "import java.util.Map;",
+            ""
+          ],
+          "deletions": [
+            "-- /dev/null"
+          ],
+          "hasBinaryChanges": false,
+          "diffSize": 2158
+        }
+      },
+      {
+        "path": "java-rest-assured/src/test/resources/allure.properties",
+        "type": "source",
+        "changes": 4,
+        "insertions": 4,
+        "deletions": 0,
+        "content": {
+          "additions": [
+            "++ b/java-rest-assured/src/test/resources/allure.properties",
+            "allure.results.directory=target/allure-results",
+            "allure.link.issue.pattern=https://github.com/kapil971390/VeriQA_API/issues/{}",
+            "allure.link.tms.pattern=https://github.com/kapil971390/VeriQA_API/issues/{}",
+            "allure.link.custom.pattern=https://veriqa.com/docs/{}"
+          ],
+          "deletions": [
+            "-- /dev/null"
+          ],
+          "hasBinaryChanges": false,
+          "diffSize": 519
+        }
+      },
+      {
+        "path": "java-rest-assured/src/test/resources/testdata/endpoints.json",
+        "type": "config",
+        "changes": 37,
+        "insertions": 37,
+        "deletions": 0,
+        "content": {
+          "additions": [
+            "++ b/java-rest-assured/src/test/resources/testdata/endpoints.json",
+            "{",
+            "\"jsonplaceholder\": {",
+            "\"base_uri\": \"https://jsonplaceholder.typicode.com\",",
+            "\"endpoints\": {",
+            "\"users\": \"/users\",",
+            "\"posts\": \"/posts\",",
+            "\"comments\": \"/comments\",",
+            "\"albums\": \"/albums\",",
+            "\"photos\": \"/photos\","
+          ],
+          "deletions": [
+            "-- /dev/null"
+          ],
+          "hasBinaryChanges": false,
+          "diffSize": 1167
+        }
+      },
+      {
+        "path": "java-rest-assured/src/test/resources/testdata/users.json",
+        "type": "config",
+        "changes": 48,
+        "insertions": 48,
+        "deletions": 0,
+        "content": {
+          "additions": [
+            "++ b/java-rest-assured/src/test/resources/testdata/users.json",
+            "{",
+            "\"validUser\": {",
+            "\"name\": \"VeriQA Test User\",",
+            "\"email\": \"testuser@veriqa.com\",",
+            "\"username\": \"veriqa_tester\",",
+            "\"phone\": \"+91-9876543210\",",
+            "\"website\": \"www.veriqa.com\",",
+            "\"company\": {",
+            "\"name\": \"VeriQA Solutions\","
+          ],
+          "deletions": [
+            "-- /dev/null"
+          ],
+          "hasBinaryChanges": false,
+          "diffSize": 1393
+        }
+      },
+      {
+        "path": "java-rest-assured/src/test/resources/testng.xml",
+        "type": "source",
+        "changes": 10,
+        "insertions": 8,
+        "deletions": 2,
+        "content": {
+          "additions": [
+            "++ b/java-rest-assured/src/test/resources/testng.xml",
+            "<suite name=\"VeriQA Enhanced API Testing Suite\" verbose=\"1\" parallel=\"tests\" thread-count=\"3\">",
+            "<test name=\"Core JSONPlaceholder API Tests\" preserve-order=\"true\">",
+            "<test name=\"Advanced API Testing Scenarios\" preserve-order=\"true\">",
+            "<classes>",
+            "<class name=\"com.veriqa.tests.AdvancedAPITests\"/>",
+            "</classes>",
+            "</test>",
+            ""
+          ],
+          "deletions": [
+            "-- a/java-rest-assured/src/test/resources/testng.xml",
+            "<suite name=\"VeriQA API Testing Suite\" verbose=\"1\">",
+            "<test name=\"JSONPlaceholder API Tests\" preserve-order=\"true\">"
+          ],
+          "hasBinaryChanges": false,
+          "diffSize": 1206
+        }
+      }
+    ]
+  },
+  "suggestions": [
+    {
+      "id": "fallback-2",
+      "title": "Test functionality in JAVA_UPGRADE_SUMMARY.md",
+      "description": "Manually verify all functionality in JAVA_UPGRADE_SUMMARY.md after 3 changes. Focus on input validation, error handling, and integration points. Pay special attention to any API endpoints and data processing logic.",
+      "priority": "Medium",
+      "category": "Functional",
+      "affectedFile": "JAVA_UPGRADE_SUMMARY.md",
+      "estimatedTime": "10-15 minutes",
+      "riskLevel": "Medium",
+      "source": "Rule-based"
+    },
+    {
+      "id": "fallback-3",
+      "title": "Test functionality in java-rest-assured/src/test/java/com/veriqa/tests/AdvancedAPITests.java",
+      "description": "Manually verify all functionality in java-rest-assured/src/test/java/com/veriqa/tests/AdvancedAPITests.java after 216 changes. Focus on input validation, error handling, and integration points. Pay special attention to any API endpoints and data processing logic.",
+      "priority": "High",
+      "category": "Functional",
+      "affectedFile": "java-rest-assured/src/test/java/com/veriqa/tests/AdvancedAPITests.java",
+      "estimatedTime": "10-15 minutes",
+      "riskLevel": "High",
+      "source": "Rule-based"
+    },
+    {
+      "id": "fallback-4",
+      "title": "Test functionality in java-rest-assured/src/test/java/com/veriqa/tests/JSONPlaceholderAPITests.java",
+      "description": "Manually verify all functionality in java-rest-assured/src/test/java/com/veriqa/tests/JSONPlaceholderAPITests.java after 11 changes. Focus on input validation, error handling, and integration points. Pay special attention to any API endpoints and data processing logic.",
+      "priority": "Medium",
+      "category": "Functional",
+      "affectedFile": "java-rest-assured/src/test/java/com/veriqa/tests/JSONPlaceholderAPITests.java",
+      "estimatedTime": "10-15 minutes",
+      "riskLevel": "Medium",
+      "source": "Rule-based"
+    },
+    {
+      "id": "fallback-5",
+      "title": "Test functionality in java-rest-assured/src/test/java/com/veriqa/utils/ResponseValidator.java",
+      "description": "Manually verify all functionality in java-rest-assured/src/test/java/com/veriqa/utils/ResponseValidator.java after 101 changes. Focus on input validation, error handling, and integration points. Pay special attention to any API endpoints and data processing logic.",
+      "priority": "High",
+      "category": "Functional",
+      "affectedFile": "java-rest-assured/src/test/java/com/veriqa/utils/ResponseValidator.java",
+      "estimatedTime": "10-15 minutes",
+      "riskLevel": "High",
+      "source": "Rule-based"
+    },
+    {
+      "id": "fallback-6",
+      "title": "Test functionality in java-rest-assured/src/test/java/com/veriqa/utils/TestDataManager.java",
+      "description": "Manually verify all functionality in java-rest-assured/src/test/java/com/veriqa/utils/TestDataManager.java after 63 changes. Focus on input validation, error handling, and integration points. Pay special attention to any API endpoints and data processing logic.",
+      "priority": "High",
+      "category": "Functional",
+      "affectedFile": "java-rest-assured/src/test/java/com/veriqa/utils/TestDataManager.java",
+      "estimatedTime": "10-15 minutes",
+      "riskLevel": "Medium",
+      "source": "Rule-based"
+    },
+    {
+      "id": "fallback-7",
+      "title": "Test functionality in java-rest-assured/src/test/resources/allure.properties",
+      "description": "Manually verify all functionality in java-rest-assured/src/test/resources/allure.properties after 4 changes. Focus on input validation, error handling, and integration points. Pay special attention to any API endpoints and data processing logic.",
+      "priority": "Medium",
+      "category": "Functional",
+      "affectedFile": "java-rest-assured/src/test/resources/allure.properties",
+      "estimatedTime": "10-15 minutes",
+      "riskLevel": "Medium",
+      "source": "Rule-based"
+    },
+    {
+      "id": "fallback-10",
+      "title": "Test functionality in java-rest-assured/src/test/resources/testng.xml",
+      "description": "Manually verify all functionality in java-rest-assured/src/test/resources/testng.xml after 10 changes. Focus on input validation, error handling, and integration points. Pay special attention to any API endpoints and data processing logic.",
+      "priority": "Medium",
+      "category": "Functional",
+      "affectedFile": "java-rest-assured/src/test/resources/testng.xml",
+      "estimatedTime": "10-15 minutes",
+      "riskLevel": "Medium",
+      "source": "Rule-based"
+    },
+    {
+      "id": "high-volume",
+      "title": "Comprehensive integration testing",
+      "description": "Due to high volume of changes (556 total), perform comprehensive integration testing across all major workflows.",
+      "priority": "High",
+      "category": "Integration",
+      "estimatedTime": "30-45 minutes",
+      "riskLevel": "High",
+      "source": "Volume-based"
+    }
+  ],
+  "analysisDate": "2025-11-16T17:31:29.799Z",
+  "savedAt": "2025-11-16T17:31:29.799Z"
+}
